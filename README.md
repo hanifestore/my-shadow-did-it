@@ -26,11 +26,11 @@ dark shadow reads at thumbnail size, no text anywhere).
 
 ## How it is written
 
-`main.py` uses only the Python standard library. The picture is
-embedded as base85 text; the program decodes it, checks it
-against the gate (whole JPEG, exactly 1024x1024, at most 1 MiB)
-and writes it to `/output/entry.png`. No packages, no network,
-no external assets, fully deterministic.
+`main.py` uses only the Python standard library. The picture
+ships beside it as `image.jpg`; the program checks it against
+the gate (whole JPEG, exactly 1024x1024, at most 1 MiB, digest
+pinned in the source) and copies it to `/output/entry.png`.
+No packages, no network, fully deterministic.
 
 ## Run
 
